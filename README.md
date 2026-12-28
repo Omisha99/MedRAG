@@ -1,8 +1,5 @@
 # MedRAG
 
-
-# MedRAG
-
 An evidence-grounded biomedical research assistant using
 Retrieval-Augmented Generation (RAG) over scientific
 literature retrieved from PubMed.
