@@ -94,7 +94,7 @@ def extract_text(element):
 
     text = "".join(element.itertext())
 
-    return "".join(text.split())
+    return " ".join(text.split())
 
 # Parse Article Records
 
